@@ -742,6 +742,13 @@ A personal reference guide for cybersecurity and information security terminolog
 
 ## Vulnerabilities in systems
 
+CICD Securing Resources:
+DevSecOps Using GitHub Actions: Building Secure CI/CD Pipelines. 
+https://medium.com/@rahulsharan512/devsecops-using-github-actions-building-secure-ci-cd-pipelines-5b6d59acab32
+6 Steps for Success with CI/CD Securing Hardening. 
+https://spectralops.io/blog/ci-cd-security-hardening/
+
+
 ## 📝 Notes
 
 These definitions are maintained as personal cybersecurity study notes and may be refined as concepts are revisited, updated, or expanded.
