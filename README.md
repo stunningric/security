@@ -28,6 +28,7 @@ A personal reference guide for cybersecurity and information security terminolog
 - [Threats to asset security](#Threats-to-asset-security)
 - [Introduction to detection and incident response](#Introduction-to-detection-and-incident-response)
 - [Network monitoring and analysis](#Network-monitoring-and-analysis)
+- [Incident investigation and response](#Incident-investigation-and-response)
 
 ---
 
@@ -966,6 +967,12 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 - **tcpdump:** A command-line network protocol analyzer
 
 - **Wireshark:** An open-source network protocol analyzer
+
+  ---
+
+# Incident investigation and response
+
+
 
 ## 📝 Notes
 
