@@ -29,7 +29,7 @@ A personal reference guide for cybersecurity and information security terminolog
 - [Introduction to detection and incident response](#Introduction-to-detection-and-incident-response)
 - [Network monitoring and analysis](#Network-monitoring-and-analysis)
 - [Incident investigation and response](#Incident-investigation-and-response)
-- [Incident investigation and response](#Incident-investigation-and-response)
+- [Network traffic and logs using IDS and SIEM tools](#Network-traffic-and-logs-using-IDS-and-SIEM-tools)
 
 ---
 
@@ -1024,6 +1024,12 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 - **Triage:** The prioritizing of incidents according to their level of importance or urgency
 
 - **VirusTotal:** A service that allows anyone to analyze suspicious files, domains, URLs, and IP addresses for malicious content
+
+ ---
+
+# Network traffic and logs using IDS and SIEM tools
+
+-
 
 
 ## 📝 Notes
