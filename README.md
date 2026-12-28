@@ -925,7 +925,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 - **True positive:** An alert that correctly detects the presence of an attack  
 
- ---
+---
 
 ## Network monitoring and analysis
 
@@ -969,7 +969,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 - **Wireshark:** An open-source network protocol analyzer
 
-  ---
+---
 
 ## Incident investigation and response
 
@@ -1025,7 +1025,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 - **VirusTotal:** A service that allows anyone to analyze suspicious files, domains, URLs, and IP addresses for malicious content
 
- ---
+---
 
 ## Network traffic and logs using IDS and SIEM tools
 
