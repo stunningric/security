@@ -17,6 +17,6 @@ Use this skill when asked to add, append, or update material in the security rep
 
 ## Short request examples
 
-- “Add these definitions to the IDS/SIEM section: …”
-- “Add this under Network monitoring and analysis: …”
-- “Append these notes to the incident response section: …”
+- “Add a new topic called [topic] with these definitions: …”
+- “Create a new README section for [topic] and add these terms: …”
+- “Update the existing [topic] section with these definitions: …”
