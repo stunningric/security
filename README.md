@@ -22,14 +22,14 @@ A personal reference guide for cybersecurity and information security terminolog
 - [The Linux operating system](#the-linux-operating-system)
 - [Linux commands in bash shell](#linux-commands-in-bash-shell)
 - [Databases and SQL](#databases-and-sql)
-- [Introduction to asset security](#Introduction-to-asset-security)
-- [Protect organizational assets](#Protect-organizational-assets)
-- [Vulnerabilities in systems](#Vulnerabilities-in-systems)
-- [Threats to asset security](#Threats-to-asset-security)
-- [Introduction to detection and incident response](#Introduction-to-detection-and-incident-response)
-- [Network monitoring and analysis](#Network-monitoring-and-analysis)
-- [Incident investigation and response](#Incident-investigation-and-response)
-- [Network traffic and logs using IDS and SIEM tools](#Network-traffic-and-logs-using-IDS-and-SIEM-tools)
+- [Introduction to asset security](#introduction-to-asset-security)
+- [Protect organizational assets](#protect-organizational-assets)
+- [Vulnerabilities in systems](#vulnerabilities-in-systems)
+- [Threats to asset security](#threats-to-asset-security)
+- [Introduction to detection and incident response](#introduction-to-detection-and-incident-response)
+- [Network monitoring and analysis](#network-monitoring-and-analysis)
+- [Incident investigation and response](#incident-investigation-and-response)
+- [Network traffic and logs using IDS and SIEM tools](#network-traffic-and-logs-using-ids-and-siem-tools)
 
 ---
 
@@ -795,7 +795,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 ---
 
-# Threats to asset security
+## Threats to asset security
 
 - **Angler phishing:** A technique where attackers impersonate customer service representatives on social media 
 
@@ -887,7 +887,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 ---
 
-# Introduction to detection and incident response
+## Introduction to detection and incident response
 
 - **Computer security incident response teams (CSIRT):** A specialized group of security professionals that are trained in incident management and response 
 
@@ -927,7 +927,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
  ---
 
-# Network monitoring and analysis
+## Network monitoring and analysis
 
 - **Command and control (C2):** The techniques used by malicious actors to maintain communications with compromised systems
 
@@ -971,7 +971,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
   ---
 
-# Incident investigation and response
+## Incident investigation and response
 
 - **Analysis:** The investigation and validation of alerts 
 
@@ -1027,7 +1027,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
  ---
 
-# Network traffic and logs using IDS and SIEM tools
+## Network traffic and logs using IDS and SIEM tools
 
 - **Anomaly-based analysis:** A detection method that identifies abnormal behavior
 
