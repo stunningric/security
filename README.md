@@ -31,7 +31,7 @@ A personal reference guide for cybersecurity and information security terminolog
 - [Incident investigation and response](#incident-investigation-and-response)
 - [Network traffic and logs using IDS and SIEM tools](#network-traffic-and-logs-using-ids-and-siem-tools)
 - [Introduction to Python](#introduction-to-python)
-- [Introduction to functions](#introduction-to-functions)
+- [Write effective Python code](#write-effective-Python-code)
 
 ---
 
@@ -1129,7 +1129,7 @@ https://spectralops.io/blog/ci-cd-security-hardening/
 
 ---
 
-## Introduction to functions
+## Write effective Python code
 
 - **Argument (Python):** The data brought into a function when it is called
 
